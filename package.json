@@ -1,0 +1,47 @@
+{
+  "name": "gespraechsfragen-de",
+  "version": "1.0.0",
+  "description": "Open German dataset & zero-dependency loader of 405 conversation prompts across 10 contexts (couples, dates, friends, long-distance, family, teams) – CC BY 4.0.",
+  "type": "module",
+  "main": "./gespraechsfragen.mjs",
+  "exports": {
+    ".": "./gespraechsfragen.mjs",
+    "./gespraechsfragen.json": "./gespraechsfragen.json",
+    "./gespraechsfragen.csv": "./gespraechsfragen.csv"
+  },
+  "files": [
+    "gespraechsfragen.mjs",
+    "gespraechsfragen.json",
+    "gespraechsfragen.csv",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.mjs"
+  },
+  "keywords": [
+    "gespraechsfragen",
+    "german",
+    "conversation",
+    "prompts",
+    "icebreaker",
+    "couples",
+    "teambuilding",
+    "dataset",
+    "nlp",
+    "naeher"
+  ],
+  "author": "Marvin Mörsberger (MoersbergerIT) <kontakt@moersbergerit.de> (https://www.moersbergerit.de/)",
+  "license": "CC-BY-4.0",
+  "homepage": "https://naeher.moersbergerit.de/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/moersberger-cmd/gespraechsfragen-de.git"
+  },
+  "bugs": {
+    "url": "https://github.com/moersberger-cmd/gespraechsfragen-de/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

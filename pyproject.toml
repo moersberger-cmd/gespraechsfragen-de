@@ -1,0 +1,49 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "gespraechsfragen-de"
+version = "1.0.0"
+description = "Open German dataset & zero-dependency loader of 405 conversation prompts across 10 contexts (couples, dates, friends, long-distance, family, teams) – CC BY 4.0."
+readme = "README.md"
+license = {text = "CC-BY-4.0"}
+requires-python = ">=3.10"
+authors = [
+  {name = "Marvin Mörsberger (MoersbergerIT)", email = "kontakt@moersbergerit.de"}
+]
+keywords = ["gespraechsfragen", "german", "conversation", "prompts", "icebreaker", "dataset", "nlp", "naeher"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Natural Language :: German",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Operating System :: OS Independent",
+]
+
+[project.urls]
+"Homepage" = "https://naeher.moersbergerit.de/"
+"Fragensammlungen" = "https://www.moersbergerit.de/naeher/"
+"MoersbergerIT" = "https://www.moersbergerit.de/"
+"Repository" = "https://github.com/moersberger-cmd/gespraechsfragen-de"
+
+[tool.hatch.build.targets.wheel]
+only-include = ["gespraechsfragen.py", "gespraechsfragen.json", "gespraechsfragen.csv"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"gespraechsfragen.py" = "gespraechsfragen.py"
+"gespraechsfragen.json" = "gespraechsfragen.json"
+"gespraechsfragen.csv" = "gespraechsfragen.csv"
+
+[tool.hatch.build.targets.sdist]
+include = [
+  "gespraechsfragen.py",
+  "gespraechsfragen.json",
+  "gespraechsfragen.csv",
+  "README.md",
+  "LICENSE",
+  "tests/*.py",
+]
