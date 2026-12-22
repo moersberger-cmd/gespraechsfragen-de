@@ -1,6 +1,6 @@
 {
   "name": "gespraechsfragen-de",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Open German dataset & zero-dependency loader of 405 conversation prompts across 10 contexts (couples, dates, friends, long-distance, family, teams) – CC BY 4.0.",
   "type": "module",
   "main": "./gespraechsfragen.mjs",
